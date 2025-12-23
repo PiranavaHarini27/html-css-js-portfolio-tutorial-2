@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Piranava Harini</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificate">certificate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Piranava Harini</div>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#skills" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+          </div>
+        </div>  
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+          <img src="./assets/images/profile.jpg.jpg" alt="Piranava Harini profile picture" /> 
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm </p>
+        <h1 class="title">Piranava Harini</h1>
+        <p class="section__text__p2"> Computer Science student</p>
+        <div class="btn-container">
+          <button 
+            class="btn btn-color-2" 
+            onclick="window.open('./assets/images/resume.example.pdf')"
+            >Download resume
+            </button>
+            <button class="btn btn-color-1" onclick="location.href-'./#contact'">
+              Contact Info
+              </button>
+        </div>
+      <div id="socials-container">
+        <img 
+        src="./assets/images/linkedin.png"
+        alt="My linkedIn profile"
+        class="icon"
+        onclick="location.href='https://www.linkedin.com/in/PiranavaHarini'"
+        />
+        <img 
+        src="./assets/images/github.png"
+        alt="My-Github-profile"
+        class="icon"
+        onclick="location.href='https://github.com/PiranavaHarini27'"
+        />
+      </div>
+    </section>  
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+             </div>
+
+                </div>
+                     <div class="details-container">
+                      <img 
+                         src="./assets/images/education.png"
+                         alt="education icon"
+                         class="icon"
+                         />
+                         <h3> Education</h3>
+                         <p> B.Tech Computer Science Business System <br />Jerusalem college of engineering</p>
+                     </div>
+                 </div>    
+                 <div class="text-container">
+                  <p> i m a Computer Science student with a strong interest in software development and web technologies. I enjoy building responsive websites and solving real-world problems through code. I m continuoulsy learning new tools and technologies to improve my skills and grow as a developer </p>
+                 </div>
+                </div>
+              </div>
+              <img src="./assets/images/arrow.png" alt="Arrow icon" class="icon arrow"
+              onclick="location.href='./#skills '>
+    </section>
+    
+        </div><!-- Dark Mode Toggle -->
+<button id="theme-toggle">🌙</button>
+
+<section id="skills">
+  <h2>My Skills</h2>
+
+  <div class="skills-container">
+    <div class="skill-card">
+      <i class="fa-solid fa-code"></i>
+      <h3>Programming</h3>
+      <p>Python, Java, C, C++</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-solid fa-laptop-code"></i>
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript, Responsive Design</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-solid fa-database"></i>
+      <h3>CS Concepts</h3>
+      <p>Data Structures, OOP, DBMS, OS Basics</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-brands fa-github"></i>
+      <h3>Tools</h3>
+      <p>VS Code, Git, GitHub, Canva</p>
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome Icons -->
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+<section id="certificates">
+  <h2>Certificate</h2>
+
+  <div class="certificate-container">
+    <div class="certificate-card">
+      <img
+        src="assets/images/simplilearn.jpg"
+        alt="Simplilearn Digital Marketing Certificate"
+      />
+
+      <h3>Introduction to Digital Marketing Fundamentals</h3>
+      <p>Simplilearn</p>
+
+      <a href="assets/images/simplilearn.jpg" target="_blank">
+        View Certificate
+      </a>
+    </div>
+  </div>
+</section>
+
+       </div>
+      </div>
+    </section>
+    <section>
+      <p class="section__text__p1">Get in touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+          <div class="contact-info-container">
+            <img
+            src="./assets/images/email.png"
+            alt="mail icon" 
+            class="icon contact-icon email-icon"/>
+            <p><a href="mailto:piranavaharini@gmail.com">piranavaharini@gmail.com</a></p>
+          </div>
+      <div class="contact-info-container">
+        <img
+        src="./assets/images/linkedin.png"
+        alt="linkedin icon"
+        class="icon contact-icon"
+        />
+        <p> <a href="https://www.linkedin.com/in/piranava-Harini-243946375">LinkedIn</a></p>
+      </div>        
+      </div>
+    </section>
+    <footer> 
+      <nav>
+           <div class="nav-links-container">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificate">certificate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+           </div>
+      </nav>
+      <p>Copyright &#169; 2025 Piranava Harini all rights reserved</p>
+      </footer>
+    <script src="script.js"></script>
+    <script src="script.js"></script>
+    <scrs"></script>
+</body>
+
+</html>
